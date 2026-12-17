@@ -257,6 +257,7 @@ opt list|set                                            status / models / owner 
 - Gemini 流式仅支持 `streamGenerateContent?alt=sse`（官方 SDK 默认行为）。
 - 决策接口不支持流式（`stream: true` 直接 400）。
 - 未实现图片生成；`/v1/embeddings` 仅对支持该端点的上游有效。
+- 本项目只在cloudflare部署使用，不更新。
 
 ## 开发
 
